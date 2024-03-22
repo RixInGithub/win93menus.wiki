@@ -1,4 +1,4 @@
-So, how are we going to document... *Menubars*? After all, there are no other reliable so- SOURCE. CODE.
+So, how are we going to document... *Menubars*? After all, there is no other reliable conte- SOURCE. CODE.
 
 Yes, I did read all of that. I read from Explorer's code, why're you asking (that is a proper word according to Quora)?
 
