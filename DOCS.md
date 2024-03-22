@@ -4,10 +4,10 @@ Yes, I did read all of that. I read from Explorer's code, why're you asking (tha
 
 I am going to list *all* of the items currently available for menus, submenus, and everything in the topic! Feel free to make, an, I dunno, a pull request or something in here? If you can't do that (my bad), post an issue about what you want to edit. I'll edit it in myself then, I suppose.
 
-# `MenuBar`
-Everything begins from here. `MenuBar`'s name came from the [official docs](https://www.windows93.net/docs/) of WINDOWS93.
+# `MenuArr`
+Everything begins from here. `MenuArr`'s name came from the [official docs](https://www.windows93.net/docs/) of WINDOWS93.
 
-The `MenuBar` is actually just an array (`[...]`) with objects that follow a syntax. From now on, the objects are going to be referenced as
+The `MenuArr` is actually just an array (`[...]`) with objects that follow a syntax. From now on, the objects are going to be referenced as
 # `MenuItem`
 This name popped from my mind. `MenuItem`s are just simple JSON objects (`{...}`) with a strict syntax. I don't know if any of these are optional, but I think your common sense should help.
 
@@ -21,9 +21,9 @@ Setting `name` strictly to `"---"` would make other items irrelevant and turns t
 ## `MenuItem.action`
 `action` must be a function.
 ## `MenuItem.items`
-I don't think this'd behave well together with `action`. Nevertheless, `items` should be an instance of `MenuBar` with other `MenuItem`s.
+I don't think this'd behave well together with `action`. Nevertheless, `items` should be an instance of `MenuArr` with other `MenuItem`s.
 
-Can also be a function that returns a proper `MenuBar`
+Can also be a function that returns a proper `MenuArr`
 ## `MenuItem.disabled`
 Either a function that *returns a boolean* or a simple boolean.
 ## `MenuItem.key`
