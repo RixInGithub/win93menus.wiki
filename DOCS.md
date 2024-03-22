@@ -21,7 +21,9 @@ Setting `name` strictly to `"---"` would make other items irrelevant and turns t
 ## `MenuItem.action`
 `action` must be a function.
 ## `MenuItem.items`
-I don't think this'd behave well together with `action`. Nevertheless, `items` an instance of `MenuBar` with other `MenuItem`s.
+I don't think this'd behave well together with `action`. Nevertheless, `items` should be an instance of `MenuBar` with other `MenuItem`s.
+
+Can also be a function that returns a proper `MenuBar`
 ## `MenuItem.disabled`
 Either a function that *returns a boolean* or a simple boolean.
 ## `MenuItem.key`
