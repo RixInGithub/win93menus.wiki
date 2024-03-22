@@ -9,4 +9,4 @@ So, I started my journey on building a window that tells you, "oh no! ur pc hack
 
 Then, of course, I derailed and that derailing led to these docs. Just in case, the virus is called [<u>REDACTED</u>].
 
-You can read the [[Intro|1 Intro]] now.
+You can read the [[docs|DOCS]] now.
