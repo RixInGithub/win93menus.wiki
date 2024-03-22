@@ -17,7 +17,7 @@ Likely ordered by alphabetical order.
 ## `MenuItem.name`
 `name` must be a human-readable string for the menu label that appears on (sub)menus.
 
-Setting `name` strictly to `"---"` would make other items irrelevant a turns the item to a separator.
+Setting `name` strictly to `"---"` would make other items irrelevant and turns the item to a separator.
 ## `MenuItem.action`
 `action` must be a function.
 ## `MenuItem.items`
