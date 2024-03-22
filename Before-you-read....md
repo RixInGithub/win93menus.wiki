@@ -9,4 +9,6 @@ So, I started my journey on building a window that tells you, "oh no! ur pc hack
 
 Then, of course, I derailed and that derailing led to these docs. Just in case, the virus is called [<u>REDACTED</u>].
 
+Oh and also, I made Infinite Menu using my knowledge
+
 You can read the [[docs|DOCS]] now.
